@@ -1,6 +1,5 @@
-// Today's checkout: hand-written glue between the three modules, patched after last year's event.
-// It works, but every assumption lives here: qty → quantity, paise → rupees, and capture's dropping of zero lines
-// before inventory can see them. The release replaces it with one contract at the boundary (src/contracts/).
+// Checkout: capture → inventory → notify. Seam 1 (capture → inventory) now runs on the Order contract: inventory
+// receives the contract's lines as they are. Seam 2 (inventory → notify) still converts paise to rupees here.
 import { captureOrder, type RawCart } from '../capture/index.js';
 import { reserve, type Stock } from '../inventory/index.js';
 import { confirmationMessage, rejectionMessage } from '../notify/index.js';
@@ -29,7 +28,7 @@ export function checkout(cart: RawCart, stock: Stock): Outcome {
   if (!captured.ok) return rejected(captured.code);
   const order = captured.order;
 
-  const res = reserve({ orderRef: order.orderRef, items: order.lines.map((l) => ({ sku: l.sku, quantity: l.qty })) }, stock);
+  const res = reserve({ orderRef: order.orderRef, items: order.lines.map(({ sku, quantity }) => ({ sku, quantity })) }, stock);
   if (!res.ok) return rejected(res.code, res.sku);
 
   return {
@@ -40,7 +39,7 @@ export function checkout(cart: RawCart, stock: Stock): Outcome {
     message: confirmationMessage({
       name: order.customerName,
       orderRef: order.orderRef,
-      itemCount: order.lines.reduce((n, l) => n + l.qty, 0),
+      itemCount: order.lines.reduce((n, l) => n + l.quantity, 0),
       total: order.totalPaise / 100,
     }),
   };
