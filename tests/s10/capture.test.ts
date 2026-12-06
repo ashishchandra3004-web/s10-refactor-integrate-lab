@@ -15,8 +15,8 @@ describe('capture produces an Order', () => {
     expect(r.order.totalPaise).toBe(54900);
   });
 
-  it('rejects invalid carts', () => {
-    expect(captureOrder(cart([l("A", -1)])).ok).toBe(false);
-    expect(captureOrder(cart([])).ok).toBe(false);
+  it('rejects negative quantities and empty carts with the codes checkout already uses', () => {
+    expect(captureOrder(cart([l('A', -1)]))).toMatchObject({ ok: false, code: 'INVALID_QTY' });
+    expect(captureOrder(cart([]))).toMatchObject({ ok: false, code: 'EMPTY_CART' });
   });
 });
