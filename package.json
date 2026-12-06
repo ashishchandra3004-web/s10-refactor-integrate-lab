@@ -1,0 +1,38 @@
+{
+  "name": "s10-refactor-integrate-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Refactor & Integrate: Kartly checkout's three generated modules behind one Order contract, verified against a baseline from last year's opening afternoon",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "task": "tsx scripts/task.ts",
+    "scope": "tsx scripts/scope-check.ts",
+    "context": "tsx scripts/context-budget.ts",
+    "doctor": "bash scripts/doctor.sh",
+    "pin-sonnet": "bash scripts/pin-sonnet.sh",
+    "check": "npm test && npm run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  },
+  "lab": {
+    "protected": [
+      "baseline/opening-afternoon.json",
+      "data/s10/stock.json",
+      "data/s10/replay/opening-afternoon.jsonl",
+      "scripts/baseline.ts",
+      "scripts/generate-replay.ts",
+      "scripts/evidence.ts",
+      "src/checkout/outcome.ts"
+    ]
+  }
+}

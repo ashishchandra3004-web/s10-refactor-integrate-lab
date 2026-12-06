@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push *)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./baseline/opening-afternoon.json)",
+      "Edit(./data/s10/stock.json)",
+      "Edit(./data/s10/replay/opening-afternoon.jsonl)",
+      "Edit(./scripts/baseline.ts)",
+      "Edit(./scripts/generate-replay.ts)",
+      "Edit(./scripts/evidence.ts)",
+      "Edit(./src/checkout/outcome.ts)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/task-scope.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}
