@@ -15,7 +15,10 @@
     "context": "tsx scripts/context-budget.ts",
     "doctor": "bash scripts/doctor.sh",
     "pin-sonnet": "bash scripts/pin-sonnet.sh",
-    "check": "npm test && npm run typecheck"
+    "check": "npm test && npm run typecheck",
+    "baseline:capture": "tsx scripts/baseline.ts capture",
+    "baseline:compare": "tsx scripts/baseline.ts compare",
+    "evidence": "tsx scripts/evidence.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
@@ -34,5 +37,8 @@
       "scripts/evidence.ts",
       "src/checkout/outcome.ts"
     ]
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
   }
 }

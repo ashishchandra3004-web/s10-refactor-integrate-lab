@@ -1,0 +1,110 @@
+[
+  {
+    "sku": "KRT-TEA-500",
+    "name": "Assam tea 500 g",
+    "pricePaise": 24900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-ATTA-5K",
+    "name": "Whole wheat atta 5 kg",
+    "pricePaise": 28900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-OIL-1L",
+    "name": "Sunflower oil 1 L",
+    "pricePaise": 16900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-RICE-5K",
+    "name": "Basmati rice 5 kg",
+    "pricePaise": 64900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-DAL-1K",
+    "name": "Toor dal 1 kg",
+    "pricePaise": 15900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-SOAP-4",
+    "name": "Bath soap, pack of 4",
+    "pricePaise": 19900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-DET-2K",
+    "name": "Detergent 2 kg",
+    "pricePaise": 39900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-BISC-6",
+    "name": "Biscuits, pack of 6",
+    "pricePaise": 12000,
+    "available": 999
+  },
+  {
+    "sku": "KRT-COFFEE-200",
+    "name": "Filter coffee 200 g",
+    "pricePaise": 29950,
+    "available": 999
+  },
+  {
+    "sku": "KRT-GHEE-1L",
+    "name": "Ghee 1 L",
+    "pricePaise": 64500,
+    "available": 999
+  },
+  {
+    "sku": "KRT-KETTLE",
+    "name": "Electric kettle 1.5 L",
+    "pricePaise": 149900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-MIXER",
+    "name": "Mixer grinder 750 W",
+    "pricePaise": 349900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-BOTTLE",
+    "name": "Steel bottle 1 L",
+    "pricePaise": 59900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-TOWEL-2",
+    "name": "Bath towels, pair",
+    "pricePaise": 79900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-LAMP",
+    "name": "LED desk lamp",
+    "pricePaise": 129900,
+    "available": 999
+  },
+  {
+    "sku": "KRT-AIRFRY",
+    "name": "Air fryer 4 L (promo)",
+    "pricePaise": 499900,
+    "available": 0
+  },
+  {
+    "sku": "KRT-PHONE-STD",
+    "name": "Phone stand (promo)",
+    "pricePaise": 29900,
+    "available": 2
+  },
+  {
+    "sku": "KRT-IRON",
+    "name": "Steam iron (promo)",
+    "pricePaise": 189900,
+    "available": 1
+  }
+]
