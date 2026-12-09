@@ -15,7 +15,8 @@ behind one Order contract, verified against a baseline captured from last year's
 | `npm run check` | Unit tests and the type check |
 | `npm run task -- T-1001` / `npm run scope` | Set the current task card / check the change stays inside it |
 
-Branches: `main` (before the baseline), `s10/demo-0-start`, `s10/demo-1-baseline`, `s10/demo-2-seam1-red`,
-`s10/demo-3-seam1-green` (learners start here), `s10/sample-ai-draft`, `s10/solution`.
+Branches: `main` (before the baseline), `origin/s10/demo-0-start`, `origin/s10/demo-1-baseline`, `origin/s10/demo-2-seam1-red`,
+`origin/s10/demo-3-seam1-green` (learners start here), `origin/s10/sample-ai-draft`, `origin/s10/solution`.
+In a fresh clone they exist only under `origin/`, so type the prefix: `git switch -c mine origin/s10/solution`.
 
 All data is synthetic. No server, no network, no keys.

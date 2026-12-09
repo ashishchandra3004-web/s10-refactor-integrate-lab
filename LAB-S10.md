@@ -20,7 +20,7 @@ merge". Checkpoint: no regression against baseline tests.
 
 ## Setup (5 min)
 
-You start where Priya's demo ended (`s10/demo-3-seam1-green`): the baseline is captured, seam 1 is integrated and fixed.
+You start where Priya's demo ended (`origin/s10/demo-3-seam1-green`): the baseline is captured, seam 1 is integrated and fixed.
 
 ```bash
 git clone https://github.com/vaibhavvashishtha/s10-refactor-integrate-lab.git
@@ -153,3 +153,6 @@ from what it says?
 | `customer message changed` on every order | Units or formatting at seam 2: compare a before and after line character by character |
 | `accepted → rejected` with INVALID_ORDER | Validation is running before normalising (see errata entry 1) |
 | `Model blocked by guardrail` | `npm run pin-sonnet`, then restart `claude` |
+| `No test files found` | You're in a subfolder. `cd` to the repo root and run `npm test` there; don't run `npx vitest` from `docs/` |
+| `tsx: not found` or `vitest: not found` | `npm ci` in the repo root, then try again |
+| `fatal: invalid reference: s10/...` | The course branches are under `origin/` in your clone: type `origin/s10/...`, not `s10/...` |
